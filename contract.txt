@@ -1,2 +1,3 @@
 contract version 1
 Alice’s update: added clause A
+Bob’s update: added clause B
