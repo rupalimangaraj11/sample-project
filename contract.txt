@@ -1,1 +1,2 @@
 contract version 1
+Bob’s update: added clause B
